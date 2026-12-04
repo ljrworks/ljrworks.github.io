@@ -1,0 +1,19 @@
+{
+  "estilos": [
+    {
+      "nombre": "Estándar",
+      "url": "https://maps.geoapify.com/v1/tile/osm-carto/{z}/{x}/{y}.png?apiKey={key}",
+      "credito": "© OpenStreetMap contributors · Geoapify"
+    },
+    {
+      "nombre": "Claro",
+      "url": "https://maps.geoapify.com/v1/tile/positron/{z}/{x}/{y}.png?apiKey={key}",
+      "credito": "© OpenStreetMap contributors · Geoapify"
+    },
+    {
+      "nombre": "Oscuro",
+      "url": "https://maps.geoapify.com/v1/tile/dark-matter/{z}/{x}/{y}.png?apiKey={key}",
+      "credito": "© OpenStreetMap contributors · Geoapify"
+    }
+  ]
+}
